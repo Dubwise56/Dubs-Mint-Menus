@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mint.GearMenu>Équipement Mint</Mint.GearMenu>
+  <Mint.GearMenuVisible>Bouton principal visible</Mint.GearMenuVisible>
+  <Mint.GearMenuDesc>Active un bouton qui ouvre un menu de gestion de l'équipement, où vous pouvez glisser-déposer l'équipement disponible sur n'importe quel colon</Mint.GearMenuDesc>
+  <Mint.Setup>Configurer</Mint.Setup>
+  <Mint.AssignMenu>Menu Mint d'affectation</Mint.AssignMenu>
+  <Mint.AssignMenuDesc>Remplace le menu d'affectation du jeu par une version Mint</Mint.AssignMenuDesc>
+  <MessageCantEquipWhileDowned>Impossible de s'équiper à terre</MessageCantEquipWhileDowned>
+  <Mint.ShowMintBillsButton>Afficher le bouton des tâches Mint</Mint.ShowMintBillsButton>
+  <Mint.ShowMintBillsButtonTip>Affiche le bouton des tâches Mint dans la barre d'onglets principale, en bas de l'écran</Mint.ShowMintBillsButtonTip>
+  <ReplacePlantMenuTip>Ouvre le menu Mint des plantes au lieu de la liste du jeu ; si désactivé, Ctrl+clic ouvre le menu Mint</ReplacePlantMenuTip>
+  <Mint.ShowBillWorkIcons>Afficher les icônes de travail</Mint.ShowBillWorkIcons>
+  <Mint.ShowBillIngredientIcons>Afficher les icônes des ingrédients</Mint.ShowBillIngredientIcons>
+  <Mint.PinCompareTip>Épingle la dernière tâche survolée et la compare à celle sous la souris</Mint.PinCompareTip>
+  <Mint.CompareDifferencesOnly>Différences seulement</Mint.CompareDifferencesOnly>
+  <Mint.CompareNoDifferences>Aucune différence</Mint.CompareNoDifferences>
+  <Mint.ConfirmDeleteTemplate>Confirmer la suppression du clone</Mint.ConfirmDeleteTemplate>
+  <Mint.RenameTemplateTip>Renommer</Mint.RenameTemplateTip>
+  <Mint.Clones>Clones</Mint.Clones>
+  <Mint.Bills>Tâches</Mint.Bills>
+  <Mint.PasteTemplateTip>Coller la liste de tâches sur l'établi</Mint.PasteTemplateTip>
+  <Mint.CloneBills>Cloner les tâches</Mint.CloneBills>
+  <Mint.DeleteTemplate>Supprimer le modèle</Mint.DeleteTemplate>
+  <Mint.CloneWorktable>Cloner la liste de tâches de cet établi</Mint.CloneWorktable>
+  <Mint.SelectABenchToAddBills>Choisissez un établi pour ajouter une tâche</Mint.SelectABenchToAddBills>
+  <AutoCloseArchitect>Fermer à la sélection</AutoCloseArchitect>
+  <AutoCloseArchitectDesc>Ferme le menu Architecte quand un bouton de construction est choisi</AutoCloseArchitectDesc>
+  <ResearchQueueTip>File de recherche : glissez pour réordonner</ResearchQueueTip>
+  <QueueResearchProj>Mettre en file</QueueResearchProj>
+  <EnablePinningResources>Autoriser à épingler les ressources</EnablePinningResources>
+  <EnablePinningResourcesTip>Ctrl+clic sur un objet de la liste des ressources pour l'épingler en haut (mode par catégories seulement)</EnablePinningResourcesTip>
+  <ShowHideResourceList>Masquer la liste des ressources</ShowHideResourceList>
+  <ShowHideResourceListTip>Masque la liste des ressources à gauche de l'écran</ShowHideResourceListTip>
+  <ReplacePlantMenu>Menu Mint des plantes</ReplacePlantMenu>
+  <ResearchCompletionMode>Fin de recherche</ResearchCompletionMode>
+  <MintHelpLinks>Liens d'aide</MintHelpLinks>
+  <MintDiscord>Discord de Dubs Mods</MintDiscord>
+  <ProjectStopped>Projet arrêté</ProjectStopped>
+  <MintWiki>Wiki de Mint Menus</MintWiki>
+  <BillSearchTip>La recherche porte sur :\n\nles mots des libellés de tâches ou de produits, par ex. pantalon\n\nles catégories de matériaux, par ex. cuir\n\nles parties du corps, par ex. tête\n\nles étiquettes, par ex. industriel\n\nles couches, par ex. couvre-chef</BillSearchTip>
+  <TargetProject>Projet visé : {0}</TargetProject>
+  <MintWheelEditMode>Cliquez sur des boutons du menu Architecte pour les ajouter à la roue\nGlissez-déposez pour les disposer dans la roue</MintWheelEditMode>
+  <MintWheelDesc>Roue Mint {0}/{1}, Ctrl+clic pour attribuer</MintWheelDesc>
+  <MintWheelMenu>Menu de la roue Mint</MintWheelMenu>
+  <MintWheelonrightclick>Roue Mint au clic droit</MintWheelonrightclick>
+  <MintWheelRightClickDesc>Ouvre la roue Mint au clic droit au lieu du menu Architecte</MintWheelRightClickDesc>
+  <MintWheel>Roue Mint</MintWheel>
+  <MintBuildMenu>Menu de construction</MintBuildMenu>
+  <AutoFocusSearch>Curseur dans la recherche</AutoFocusSearch>
+  <AutoFocusSearchDesc>Place automatiquement le curseur dans la recherche à chaque ouverture du menu de construction</AutoFocusSearchDesc>
+  <OverrideArchitectTab>Remplacer l'onglet Architecte</OverrideArchitectTab>
+  <OverrideArchitectTabDesc>Fait du menu Mint de construction l'onglet Architecte par défaut (maintenez Ctrl pour l'onglet du jeu)</OverrideArchitectTabDesc>
+  <ResearchMenu>Recherche</ResearchMenu>
+  <MintListWidth>Largeur de la liste</MintListWidth>
+  <OverrideResearchTab>Remplacer l'onglet Recherche</OverrideResearchTab>
+  <OverrideResearchTabDesc>Fait du menu Mint de recherche l'onglet Recherche par défaut (maintenez Ctrl pour l'onglet du jeu)</OverrideResearchTabDesc>
+  <UnlockedThings>Débloque</UnlockedThings>
+  <HideFinishedProjects>Masquer les recherches terminées</HideFinishedProjects>
+  <HideLockedProjects>Masquer les recherches verrouillées</HideLockedProjects>
+  <PinnedRes>Épinglées</PinnedRes>
+  <MintResourceReadout>Liste Mint des ressources</MintResourceReadout>
+  <MintBills>Tâches</MintBills>
+  <ListWidth>Largeur de la liste</ListWidth>
+  <RowHeight>Hauteur des lignes</RowHeight>
+  <InfocardWidth>Largeur de la fiche</InfocardWidth>
+  <TopOffset>Décalage du haut</TopOffset>
+  <MaxHeight>Hauteur maximale</MaxHeight>
+  <MintPlants>Plantes</MintPlants>
+  <BoxSizeX>Largeur des cases</BoxSizeX>
+  <BoxSizeY>Hauteur des cases</BoxSizeY>
+  <MintResetAll>Tout réinitialiser</MintResetAll>
+  <Mint.ConfirmDisallowBuilding>Interdire le bâtiment {0} ?</Mint.ConfirmDisallowBuilding>
+  <Mint.SomethingWentWrong>Oups, quelque chose s'est mal passé !</Mint.SomethingWentWrong>
+  <Mint.ResearchTabs>Onglets</Mint.ResearchTabs>
+  <Mint.ProjectsShiftClickToQueue>Projets : Maj+clic pour mettre en file</Mint.ProjectsShiftClickToQueue>
+  <Mint.QueueCurrent>Actuel</Mint.QueueCurrent>
+  <Mint.QueueStep>Étape {0}/{1}</Mint.QueueStep>
+  <Mint.CompletionModeDialog>Fenêtre</Mint.CompletionModeDialog>
+  <Mint.CompletionModeLetter>Notification</Mint.CompletionModeLetter>
+  <Mint.SortWeapon>Arme</Mint.SortWeapon>
+  <Mint.SortColonistBar>Barre des colons</Mint.SortColonistBar>
+  <Mint.PinCompareBuildingTip>Épingle ce bâtiment et le compare à celui sous la souris. Maj+clic sur n'importe quel bâtiment pour l'épingler.</Mint.PinCompareBuildingTip>
+  <Mint.SortByStat>Trier par stat</Mint.SortByStat>
+  <Mint.SortDefault>Ordre par défaut</Mint.SortDefault>
+  <Mint.SortedByHigh>{0}, décroissant</Mint.SortedByHigh>
+  <Mint.SortedByLow>{0}, croissant</Mint.SortedByLow>
+  <Mint.SortTip>Trie les bâtiments affichés selon une stat et montre la valeur de chacun. Choisissez de nouveau la même stat pour inverser l'ordre. Sans catégorie sélectionnée, toutes les catégories sont classées ensemble et les bâtiments sans cette stat sont écartés.</Mint.SortTip>
+  <Mint.Search>Rechercher</Mint.Search>
+  <Mint.PinCategoryTip>Épingle cette catégorie en haut de la liste</Mint.PinCategoryTip>
+  <Mint.ShowAsList>Afficher en liste</Mint.ShowAsList>
+  <Mint.ShowAsGrid>Afficher en grille</Mint.ShowAsGrid>
+  <Mint.WheelLayout>Disposition</Mint.WheelLayout>
+  <Mint.WheelLayoutTip>Roue : des anneaux autour de la souris.\nGrille : des lignes et des colonnes autour de la souris.</Mint.WheelLayoutTip>
+  <Mint.WheelLayoutWheel>Roue</Mint.WheelLayoutWheel>
+  <Mint.WheelLayoutGrid>Grille</Mint.WheelLayoutGrid>
+  <Mint.WheelSizing>Taille</Mint.WheelSizing>
+  <Mint.WheelSizingTip>Fixe : un nombre défini d'emplacements qui gardent leur place, même vides.\nAuto : la roue ou la grille s'agrandit quand vous ajoutez des boutons.</Mint.WheelSizingTip>
+  <Mint.WheelSizingFixed>Fixe</Mint.WheelSizingFixed>
+  <Mint.WheelSizingAuto>Auto</Mint.WheelSizingAuto>
+  <Mint.AutoWheelEditMode>Cliquez sur des boutons du menu Architecte ou du menu Mint de construction pour les ajouter, ou sur un bouton déjà dans la roue pour le retirer. Cliquez d'abord sur un bouton pour placer les suivants devant lui.\nGlissez les boutons pour les échanger, clic droit pour en retirer un.</Mint.AutoWheelEditMode>
+  <Mint.WheelColumns>Colonnes : {0}</Mint.WheelColumns>
+  <Mint.WheelGridRows>Lignes : {0}</Mint.WheelGridRows>
+  <Mint.DesignatorBars>Barres de boutons</Mint.DesignatorBars>
+  <Mint.ShowDesignatorBars>Afficher les barres de boutons</Mint.ShowDesignatorBars>
+  <Mint.DesignatorBarsTip>Des rangées de boutons de construction qui restent à l'écran. Réglez-les avec l'engrenage qui apparaît au survol d'une barre.</Mint.DesignatorBarsTip>
+  <Mint.SetUpBars>Configurer les barres</Mint.SetUpBars>
+  <Mint.BarSetupTip>Configurer les barres de boutons</Mint.BarSetupTip>
+  <Mint.BarSetupHelp>Cliquez sur un emplacement, puis sur des boutons du menu Architecte ou du menu Mint de construction pour le remplir.\nGlissez les emplacements pour les réorganiser, clic droit pour en vider un. Glissez une barre par son titre.</Mint.BarSetupHelp>
+  <Mint.AddBar>Ajouter une barre</Mint.AddBar>
+  <Mint.BarLabel>Barre {0} : {1}x{2}</Mint.BarLabel>
+  <Mint.BarMoveTip>Glissez pour déplacer la barre.</Mint.BarMoveTip>
+  <Mint.DeleteBarTip>Supprimer cette barre.</Mint.DeleteBarTip>
+  <Mint.DeleteBarConfirm>Supprimer cette barre et ses boutons ?</Mint.DeleteBarConfirm>
+  <Mint.BarBiggerTip>Agrandir les boutons.</Mint.BarBiggerTip>
+  <Mint.BarSmallerTip>Réduire les boutons.</Mint.BarSmallerTip>
+  <Mint.BarAddRowTip>Ajouter une ligne.</Mint.BarAddRowTip>
+  <Mint.BarRemoveRowTip>Retirer la ligne du bas.</Mint.BarRemoveRowTip>
+  <Mint.BarAddColumnTip>Ajouter une colonne.</Mint.BarAddColumnTip>
+  <Mint.BarRemoveColumnTip>Retirer la colonne de droite.</Mint.BarRemoveColumnTip>
+  <Mint.FixedWheelEditMode>Cliquez sur un emplacement, puis sur des boutons du menu Architecte ou du menu Mint de construction pour le remplir. Sans emplacement choisi, un clic remplit le premier emplacement vide, ou retire un bouton déjà dans la roue.\nGlissez les emplacements pour les échanger, clic droit pour en vider un.</Mint.FixedWheelEditMode>
+  <Mint.WheelRings>Anneaux : {0}</Mint.WheelRings>
+  <Mint.WheelButtonSize>Taille : {0}</Mint.WheelButtonSize>
+  <Mint.AddRingTip>Ajouter un anneau d'emplacements.</Mint.AddRingTip>
+  <Mint.RemoveRingTip>Retirer l'anneau extérieur.</Mint.RemoveRingTip>
+  <Mint.WheelFull>La roue Mint est pleine. Ajoutez un anneau dans ses réglages.</Mint.WheelFull>
+</LanguageData>

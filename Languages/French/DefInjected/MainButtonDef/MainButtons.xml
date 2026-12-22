@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MintMenus.label>Mint Menus</MintMenus.label>
+  <MintMenus.description>Rechercher parmi tous les bâtiments de tous les mods.</MintMenus.description>
+  <MintResearch.label>recherche Mint</MintResearch.label>
+  <MintResearch.description>Rechercher parmi les projets de recherche.</MintResearch.description>
+  <MintDesignators.label>boutons Mint</MintDesignators.label>
+  <MintDesignators.description>Choisir rapidement un bouton de construction.</MintDesignators.description>
+  <MintBillMenu.label>tâches Mint</MintBillMenu.label>
+  <MintBillMenu.description>Voir toutes les tâches.</MintBillMenu.description>
+  <MintGearMenu.label>équipement Mint</MintGearMenu.label>
+  <MintGearMenu.description>Voir l'équipement de tous les colons.</MintGearMenu.description>
+</LanguageData>
