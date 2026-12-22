@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MintMenus_BuildMenu.label>construction Mint</MintMenus_BuildMenu.label>
+  <MintMenus_MintResearch.label>recherche Mint</MintMenus_MintResearch.label>
+  <MintMenus_MintWheel.label>roue Mint</MintMenus_MintWheel.label>
+  <MintMenus_MintBillMenu.label>tâches Mint</MintMenus_MintBillMenu.label>
+  <MintMenus_PinningHide.label>masquer la liste des ressources (sauf épingles)</MintMenus_PinningHide.label>
+  <MintMenus_MintGearMenu.label>équipement Mint</MintMenus_MintGearMenu.label>
+</LanguageData>
